@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Club Infographic</title>
+</head>
+<body>
+    <h1>University of Santo Tomas Club Infographic</h1>
+
+    <div id="output">
+        <h2><label>Select a club:</label></h2>
+       <select id="menu">
+        <option id="">Select a club</option>
+        <option id="Math_club">Math Club</option>
+        <option id="Vball_varsity">Volleyball Varsity Team</option>
+        <option id="Com_arts">Communication Arts Club</option>
+        <option id="Soc_sci">Social Science Club</option>
+        <option id="Dead_poets">Dead Poets Society</option>
+        <option id="dance_club">Dance Club</option>
+        </select>
+        <button type="button" py-click="show_info()">Show Club Info</button>
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
